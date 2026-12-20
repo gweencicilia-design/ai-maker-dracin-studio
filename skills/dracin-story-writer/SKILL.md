@@ -32,6 +32,7 @@ Ide cerita → Naskah → Storyboard → Karakter → Gambar → Video → Dubbi
 Skill ini bekerja pada tahapnya sendiri dan tidak melompati dependensi tahap sebelumnya yang belum Approved/Completed.
 
 ## Hubungan dengan Skill Lain
+- `dracin-kaggle-research` — riset model analisis naskah (rekomendasi eksperimen, bukan produksi)
 - `gemini-ai-connector` — provider utama cerita (connected_tested_pass, gemini-3.5-flash-lite)
 - `groq-ai-connector` — brainstorming/dialog/pengembangan cerita alternatif (Groq bukan Grok; connected_tested_pass, qwen/qwen3.8-27b)
 - `grok-ai-connector` — sumber ide/dialog opsional via xAI API (belum teruji sampai API key pemilik masuk + tes berhasil; hasilnya bahan mentah untuk direview)

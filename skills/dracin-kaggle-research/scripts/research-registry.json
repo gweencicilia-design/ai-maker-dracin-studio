@@ -1,0 +1,26 @@
+{
+  "notebooks": [
+    {
+      "title": "CONTOH: Analisis konflik naskah dracin",
+      "ref": "template-eksperimen.ipynb (lokal, belum di Kaggle)",
+      "purpose": "Uji model open-source klasifikasi konflik untuk story-writer",
+      "dataset": "",
+      "dataset_license": "needs_verification",
+      "status": "contoh",
+      "added": "2026-12-20"
+    }
+  ],
+  "experiments": [
+    {
+      "model": "contoh-model-open-source",
+      "task": "analisis naskah/karakter",
+      "dataset": "",
+      "dataset_license": "needs_verification",
+      "metric": "belum diukur",
+      "result": "entri contoh registry, bukan run nyata",
+      "conclusion": "menunggu akun Kaggle terhubung",
+      "label": "contoh",
+      "recorded": "2026-12-20"
+    }
+  ]
+}

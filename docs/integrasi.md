@@ -78,3 +78,15 @@ provider, status dashboard `docs/provider-status.json`. Tes 21 Des 2026:
 Gemini PASS, Groq PASS, Leonardo BLOCKED (tanpa key), Grok BLOCKED (key
 ditolak, tidak di-request ulang), Flow PARTIAL (saldo terakhir 0). Uji
 switching CEO Dingin shot 1 berakhir QUEUED dengan rantai alasan lengkap.
+
+## Kaggle Research Module (penelitian, bukan produksi)
+Skill `dracin-kaggle-research`: registry notebook eksperimen, pengujian
+model open-source untuk analisis naskah/karakter, pencatatan hasil,
+referensi dataset berizin (lisensi dicatat; tidak jelas =
+needs_verification). Template aman tanpa secret di `research/kaggle/`.
+Status 21 Des 2026: **Connected** — token pemilik tersimpan di secure
+credential storage, tes koneksi PASS (API menerima token, daftar
+notebook terbaca). GPU availability dan quota **unknown** sampai
+notebook eksperimen benar-benar dijalankan. Kaggle BUKAN server produksi dan BUKAN pengganti
+Flow/Veo; patuhi kebijakan Kaggle, jangan akali batas GPU, jangan
+simpan API key di notebook publik.

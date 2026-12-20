@@ -32,6 +32,7 @@ Ide cerita → Naskah → Storyboard → Karakter → Gambar → Video → Dubbi
 Skill ini bekerja pada tahapnya sendiri dan tidak melompati dependensi tahap sebelumnya yang belum Approved/Completed.
 
 ## Hubungan dengan Skill Lain
+- `dracin-kaggle-research` — registry riset Kaggle disimpan sebagai memori proyek
 - `dracin-boss-manager`
 - `dracin-quality-control`
 

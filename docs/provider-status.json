@@ -41,6 +41,13 @@
       "model": "media Muse",
       "usage_terakhir": "gambar adegan 720x1280 tergenerate (21 Des 2026)",
       "catatan": "fallback berlabel untuk gambar Leonardo"
+    },
+    {
+      "provider": "Kaggle (riset saja)",
+      "status": "Connected",
+      "model": null,
+      "usage_terakhir": "tes koneksi PASS 21 Des 2026: API menerima token, daftar notebook terbaca",
+      "catatan": "modul penelitian/eksperimen, BUKAN produksi/pengganti Flow; GPU/quota unknown sampai notebook dijalankan"
     }
   ],
   "video_provider_manager": {
