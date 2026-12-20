@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+*.env
+*secret*
+*token*
+*.key
+*.pem
+output/
+renders/
+*.mp4
+*.mp3
+*.wav
+.DS_Store
