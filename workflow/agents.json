@@ -155,12 +155,13 @@
       "skill": "dracin-video-generator"
     },
     {
-      "blocker": "Dubbing Indonesia terpisah dan lip-sync nyata belum diuji end-to-end",
+      "blocker": "Dubbing dialog terbukti; lip-sync nyata (MuseTalk/GPU) belum diuji end-to-end",
       "evidence": [
         "shot Flow uji memiliki audio",
-        "validator lip-sync menolak Approved tanpa persetujuan pemilik"
+        "validator lip-sync menolak Approved tanpa persetujuan pemilik",
+        "Phase 5 (21 Des 2026): dubbing dialog Indonesia 2 suara (pria CEO + wanita) 3 baris naskah CEO Dingin dihasilkan via TTS Muse dan dimix ke klip 720x1280 16 detik, mean -16,7 dB; lip-sync BELUM terbukti"
       ],
-      "evidence_status": "PARTIAL",
+      "evidence_status": "PARTIAL_DUBBING_PROVEN",
       "id": "ai_voice_dubbing",
       "inputs": [
         "dialog Approved",
@@ -176,7 +177,7 @@
         "kloning suara",
         "layanan berbayar"
       ],
-      "real_backend": "Audio bawaan Flow untuk shot uji; skill lip-sync validator terbukti, backend MuseTalk/GPU belum terbukti",
+      "real_backend": "TTS Muse (2 suara karakter, bahasa Indonesia) + mixing FFmpeg; lip-sync MuseTalk/GPU belum terbukti",
       "responsibilities": [
         "suara karakter",
         "dialog bahasa Indonesia",

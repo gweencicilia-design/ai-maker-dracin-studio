@@ -32,6 +32,7 @@ Ide cerita → Naskah → Storyboard → Karakter → Gambar → Video → Dubbi
 Skill ini bekerja pada tahapnya sendiri dan tidak melompati dependensi tahap sebelumnya yang belum Approved/Completed.
 
 ## Hubungan dengan Skill Lain
+- `gemini-ai-connector` — audit anchor konsistensi antar-prompt (connected_tested_pass, gemini-3.5-flash-lite)
 - `dracin-script-breakdown`
 - `dracin-scene-image-maker`
 - `dracin-video-generator`

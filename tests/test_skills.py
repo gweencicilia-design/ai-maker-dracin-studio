@@ -21,8 +21,9 @@ class TestStructure(unittest.TestCase):
 class TestSkills(unittest.TestCase):
     def test_twelve_skills_valid(self):
         found = sorted(d.name for d in (ROOT/"skills").iterdir() if d.is_dir())
-        self.assertEqual(found, sorted(EXPECTED))
-        for name in EXPECTED:
+        # 12 skill inti + skill konektor tambahan yang sah
+        self.assertEqual(found, sorted(EXPECTED + ["grok-ai-connector", "gemini-ai-connector", "groq-ai-connector"]))
+        for name in EXPECTED + ["grok-ai-connector", "gemini-ai-connector", "groq-ai-connector"]:
             text = (ROOT/"skills"/name/"SKILL.md").read_text(encoding="utf-8")
             self.assertTrue(text.startswith("---\n"), name)
             fm = text.split("---", 2)[1]

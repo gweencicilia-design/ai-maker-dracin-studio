@@ -1,18 +1,28 @@
 import pathlib, shutil, subprocess, sys, tempfile, unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from integrations import grok, leonardo_ai
+from integrations import gemini, grok, groq, leonardo_ai
 from integrations.ai_voice import VoiceBackendMissing, synthesize_narration
 from integrations.google_flow_veo import FlowRenderPlan, FlowShotPackage
 
 class TestStubsHonest(unittest.TestCase):
     def test_leonardo_not_connected(self):
-        self.assertEqual(leonardo_ai.STATUS, "not_connected")
+        self.assertEqual(leonardo_ai.STATUS, "manual_workflow_only")
         with self.assertRaises(leonardo_ai.NotConnectedError):
             leonardo_ai.generate("prompt")
     def test_grok_not_connected(self):
-        self.assertEqual(grok.STATUS, "not_connected")
+        self.assertEqual(grok.STATUS, "key_rejected_waiting_new_key")
         with self.assertRaises(grok.NotConnectedError):
             grok.generate("prompt")
+    def test_gemini_connected_tested_pass(self):
+        self.assertEqual(gemini.STATUS, "connected_tested_pass")
+        self.assertEqual(gemini.DEFAULT_MODEL, "gemini-3.5-flash-lite")
+        with self.assertRaises(gemini.NotConnectedError):
+            gemini.generate("prompt")
+    def test_groq_connected_tested_pass(self):
+        self.assertEqual(groq.STATUS, "connected_tested_pass")
+        self.assertEqual(groq.DEFAULT_MODEL, "qwen/qwen3.8-27b")
+        with self.assertRaises(groq.NotConnectedError):
+            groq.generate("prompt")
     def test_voice_requires_backend(self):
         with self.assertRaises(VoiceBackendMissing):
             synthesize_narration("Halo", "/tmp/x.mp3")

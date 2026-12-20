@@ -1,20 +1,28 @@
-"""Leonardo AI — BELUM TERHUBUNG (stub terdokumentasi).
+"""Leonardo AI — API BELUM TERHUBUNG; workflow manual website tersedia.
 
-Tidak ada koneksi, endpoint, atau API key di modul ini, dan tidak boleh
-ditambahkan ke repository. Aktivasi mensyaratkan: (1) API resmi Leonardo AI,
-(2) akun milik pemilik studio, (3) izin eksplisit pemilik termasuk batas
-biaya, (4) kredensial disimpan di penyimpanan aman di luar repo,
-(5) uji nyata sebelum status integrasi dinaikkan dari "belum terhubung".
+Tidak ada koneksi API, endpoint, atau API key di modul ini. Jalur yang
+sah saat ini adalah workflow manual akun gratis lewat website Leonardo
+(lihat ``docs/leonardo-manual-workflow.md``): prompt package konsisten
+wajah/pakaian dibuat studio, pemilik generate di website, hasil gambar
+disimpan ke folder aset proyek dan di-QC konsistensinya. Jangan
+melakukan pembelian kredit otomatis.
+
+Aktivasi API mensyaratkan: (1) API resmi Leonardo AI, (2) akun pemilik,
+(3) izin eksplisit termasuk batas biaya, (4) kredensial di penyimpanan
+aman di luar repo, (5) uji nyata sebelum status dinaikkan.
 """
 from __future__ import annotations
 
-STATUS = "not_connected"
+STATUS = "manual_workflow_only"
+MANUAL_WORKFLOW = "docs/leonardo-manual-workflow.md"
+
 
 class NotConnectedError(RuntimeError):
     pass
 
+
 def generate(*args, **kwargs):
     raise NotConnectedError(
-        "Leonardo AI belum terhubung. Butuh API resmi + akun dan izin eksplisit "
-        "pemilik; lihat docs/integrasi.md. Jangan mengarang koneksi."
+        "Leonardo API belum terhubung. Gunakan workflow manual website "
+        f"({MANUAL_WORKFLOW}); jangan mengarang koneksi atau hasil gambar."
     )
