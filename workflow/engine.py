@@ -190,14 +190,18 @@ def create_episode_pipeline(episode_id: str, title: str) -> StudioWorkflow:
     """Rantai produksi satu episode dari naskah sampai persetujuan Boss AI."""
     wf = StudioWorkflow()
     steps = [
+        ("memory", "Catatan proyek, keputusan, bukti, riwayat revisi", "ai_project_memory", [], False),
         ("script", "Ide, sinopsis, dialog, naskah", "ai_scriptwriter", [], False),
         ("director", "Shot list, kamera, kontinuitas", "ai_director", ["script"], False),
         ("character", "Character sheet, lokasi, konsistensi", "ai_character_designer", ["director"], False),
-        ("video", "Generate klip per adegan 9:16", "ai_video_generator", ["character"], True),
+        ("image", "Keyframe adegan / prompt package gambar", "ai_scene_image_maker", ["character"], False),
+        ("video", "Generate klip per adegan 9:16", "ai_video_generator", ["image"], True),
         ("voice", "Dialog Indonesia, emosi, lip-sync bila tersedia", "ai_voice_dubbing", ["video"], False),
-        ("editor", "Assembly, subtitle, musik berlisensi, ekspor 9:16", "ai_video_editor", ["voice"], False),
+        ("subtitle", "Subtitle Indonesia sinkron timing shot", "ai_subtitle_maker", ["voice"], False),
+        ("editor", "Assembly, subtitle terbakar, musik berlisensi, ekspor 9:16", "ai_video_editor", ["subtitle"], False),
         ("qc", "QC video, dialog, subtitle, adegan terlewat", "ai_quality_control", ["editor"], False),
-        ("boss_final", "Persetujuan akhir dan laporan pemilik", "boss_ai", ["qc"], True),
+        ("boss_final", "Persetujuan akhir dan laporan pemilik", "boss_ai", ["qc"], False),
+        ("publishing", "Paket publikasi; publish hanya atas persetujuan pemilik", "ai_publishing_manager", ["boss_final"], True),
     ]
     for suffix, step_title, owner, deps, gate in steps:
         wf.add(

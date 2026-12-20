@@ -1,7 +1,7 @@
 # AI MAKER DRACIN STUDIO
 
 Perusahaan produksi **Chinese Short Drama (Dracin)** berbasis AI: satu **Bos AI (CEO)**
-memimpin **12 karyawan virtual** untuk memproduksi drama vertikal 9:16 dari ide cerita
+memimpin **11 karyawan virtual** (12 skill termasuk Boss AI) untuk memproduksi drama vertikal 9:16 dari ide cerita
 hingga video final siap publikasi. Pemilik studio: **Kirana Gween**.
 
 > Prinsip utama: **jangan mengarang status pekerjaan.** Semua status berasal dari hasil

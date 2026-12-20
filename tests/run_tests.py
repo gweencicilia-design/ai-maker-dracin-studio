@@ -12,6 +12,8 @@ GROUPS = {
         "tests.test_workflow",
     "Integrasi (stub jujur, Flow plan, voice, FFmpeg nyata)":
         "tests.test_integrations",
+    "Simulasi tugas 12 skill + konsistensi antar-skill (data proyek asli)":
+        "tests.test_skill_simulations",
 }
 
 def main() -> int:
