@@ -22,18 +22,18 @@ class TestSkills(unittest.TestCase):
     def test_twelve_skills_valid(self):
         found = sorted(d.name for d in (ROOT/"skills").iterdir() if d.is_dir())
         # 12 skill inti + skill konektor tambahan yang sah
-        self.assertEqual(found, sorted(EXPECTED + ["grok-ai-connector", "gemini-ai-connector", "groq-ai-connector"]))
-        for name in EXPECTED + ["grok-ai-connector", "gemini-ai-connector", "groq-ai-connector"]:
+        self.assertEqual(found, sorted(EXPECTED + ["grok-ai-connector", "gemini-ai-connector", "groq-ai-connector", "leonardo-ai-connector", "dracin-multi-ai-orchestrator"]))
+        for name in EXPECTED + ["grok-ai-connector", "gemini-ai-connector", "groq-ai-connector", "leonardo-ai-connector", "dracin-multi-ai-orchestrator"]:
             text = (ROOT/"skills"/name/"SKILL.md").read_text(encoding="utf-8")
             self.assertTrue(text.startswith("---\n"), name)
             fm = text.split("---", 2)[1]
             self.assertIn(f"name: {name}", fm)
             self.assertRegex(fm, r"description: .+")
-            self.assertIn("version: 1.0.0", fm)
+            self.assertRegex(fm, r"version: \d+\.\d+\.\d+")
             for s in SECTIONS:
                 self.assertIn(s, text, f"{name} missing {s}")
             for ref in re.findall(r"`(dracin-[a-z-]+)`", text):
-                self.assertIn(ref, EXPECTED, f"{name} -> {ref} tidak valid")
+                self.assertIn(ref, EXPECTED + ["dracin-multi-ai-orchestrator"], f"{name} -> {ref} tidak valid")
             self.assertIn("Anti-klaim-simulasi", text)
 
 class TestNoSecrets(unittest.TestCase):

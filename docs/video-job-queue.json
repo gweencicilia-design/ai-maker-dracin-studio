@@ -1,0 +1,44 @@
+[
+  {
+    "job_id": "video-0001",
+    "status": "QUEUED",
+    "task": {
+      "project": "CEO Dingin Jatuh Cinta kepada Gadis Miskin",
+      "shot": "shot-01",
+      "prompt": "CEO menangkap tangan antagonis yang hendak menampar pelayan di gala",
+      "character_identity": "Lu Beichen + Lin Xiaoyu (anchor konsistensi paket produksi)",
+      "scene_continuity": "gala keluarga Lu, hook 5 detik pertama",
+      "duration_s": 8,
+      "aspect_ratio": "9:16",
+      "quality": "720x1280"
+    },
+    "switching_reasons": [
+      {
+        "provider": "Google Flow/Veo",
+        "keputusan": "dilewati",
+        "alasan": "kredit habis (saldo terakhir 0); saldo kredit habis (0), menunggu refresh harian terbukti terisi"
+      },
+      {
+        "provider": "Grok xAI",
+        "keputusan": "dilewati",
+        "alasan": "key ditolak 'Incorrect API key'; kemampuan video API resmi belum terbukti"
+      },
+      {
+        "provider": "Gemini/Veo",
+        "keputusan": "dilewati",
+        "alasan": "Gemini teks + analisis gambar terbukti; generasi video via API BELUM terbukti capability/quota-nya"
+      },
+      {
+        "provider": "Leonardo AI",
+        "keputusan": "dilewati",
+        "alasan": "belum ada Production API Key; dukungan video belum terbukti"
+      },
+      {
+        "provider": "Groq (BUKAN Grok)",
+        "keputusan": "bukan video generator",
+        "alasan": "Groq hanya script/dialog/prompt, tidak pernah ditandai video generator"
+      }
+    ],
+    "prompt_assist": "Groq/Gemini dapat menyiapkan prompt sambil menunggu provider video"
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "providers": [
+    {
+      "provider": "Google Gemini",
+      "status": "Connected",
+      "model": "gemini-3.5-flash-lite",
+      "usage_terakhir": "tes fungsi v1.1.0: script 561 token, analisis gambar 1.538 token (21 Des 2026)",
+      "catatan": "connected_tested_pass; naskah, storyboard, analisis gambar, konsistensi"
+    },
+    {
+      "provider": "Groq (BUKAN Grok)",
+      "status": "Connected",
+      "model": "qwen/qwen3.8-27b",
+      "usage_terakhir": "test-connection PASS, 25 token (21 Des 2026)",
+      "catatan": "connected_tested_pass; fallback berlabel untuk ide/dialog Grok"
+    },
+    {
+      "provider": "Grok xAI",
+      "status": "Error",
+      "model": "grok-4 (default, belum teruji)",
+      "usage_terakhir": null,
+      "catatan": "key_rejected_waiting_new_key: 'Incorrect API key'; API berbayar tidak diaktifkan tanpa persetujuan pemilik; workflow manual tersedia"
+    },
+    {
+      "provider": "Leonardo AI",
+      "status": "Disconnected",
+      "model": "Phoenix 1.0 (default docs resmi, belum teruji)",
+      "usage_terakhir": null,
+      "catatan": "prepared_not_tested; menunggu Production API Key + persetujuan kredit; workflow manual tersedia"
+    },
+    {
+      "provider": "Google Flow/Veo",
+      "status": "Disconnected",
+      "model": "Veo 3.1 Lite",
+      "usage_terakhir": "10 kredit/shot terverifikasi; saldo terakhir dicek 0 kredit (21 Des 2026)",
+      "catatan": "render menunggu saldo kredit harian terisi + persetujuan pemilik"
+    },
+    {
+      "provider": "Generator gambar Muse",
+      "status": "Connected",
+      "model": "media Muse",
+      "usage_terakhir": "gambar adegan 720x1280 tergenerate (21 Des 2026)",
+      "catatan": "fallback berlabel untuk gambar Leonardo"
+    }
+  ],
+  "video_provider_manager": {
+    "connection_tests": [
+      {
+        "provider": "Google Gemini",
+        "label": "PASS",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+          "totalTokenCount": 11
+        },
+        "error": null
+      },
+      {
+        "provider": "Groq (BUKAN Grok)",
+        "label": "PASS",
+        "model": "qwen/qwen3.8-27b",
+        "usage": {
+          "total_tokens": 25
+        },
+        "error": null
+      },
+      {
+        "provider": "Leonardo AI",
+        "label": "BLOCKED",
+        "model": null,
+        "usage": null,
+        "error": "Production API Key belum tersimpan; test-connection gagal jelas exit 1"
+      },
+      {
+        "provider": "Grok xAI",
+        "label": "BLOCKED",
+        "error": "tidak di-request ulang: key tercatat ditolak 'Incorrect API key'"
+      },
+      {
+        "provider": "Google Flow/Veo",
+        "label": "PARTIAL",
+        "error": "render terbukti sebelumnya 10 kredit/shot; saldo terakhir tercatat 0"
+      }
+    ],
+    "video_priority": [
+      {
+        "provider": "Google Flow/Veo",
+        "priority": 1,
+        "capability": "video",
+        "capability_proven": true,
+        "status": "Disconnected",
+        "quota": {
+          "remaining_credits_last_check": 0,
+          "cost_per_shot_credits": 10,
+          "checked": "21 Des 2026 (catatan saldo terakhir, tanpa browser)"
+        },
+        "estimated_cost": "10 kredit gratis/shot (Veo 3.1 Lite 9:16 8 dtk, terverifikasi)",
+        "blocker": "saldo kredit habis (0), menunggu refresh harian terbukti terisi"
+      },
+      {
+        "provider": "Grok xAI",
+        "priority": 2,
+        "capability": "video_if_official_api",
+        "capability_proven": false,
+        "status": "Error",
+        "quota": null,
+        "estimated_cost": "unknown (API berbayar, tidak diaktifkan tanpa persetujuan pemilik)",
+        "blocker": "key ditolak 'Incorrect API key'; kemampuan video API resmi belum terbukti"
+      },
+      {
+        "provider": "Gemini/Veo",
+        "priority": 3,
+        "capability": "video_if_capability_and_quota",
+        "capability_proven": false,
+        "status": "Connected",
+        "quota": null,
+        "estimated_cost": "unknown untuk video (teks/analisis gambar terbukti di free tier)",
+        "blocker": "Gemini teks + analisis gambar terbukti; generasi video via API BELUM terbukti capability/quota-nya"
+      },
+      {
+        "provider": "Leonardo AI",
+        "priority": 4,
+        "capability": "image_character_video_if_supported",
+        "capability_proven": false,
+        "status": "Disconnected",
+        "quota": null,
+        "estimated_cost": "unknown (kredit API berbayar, tanpa pembelian otomatis)",
+        "blocker": "belum ada Production API Key; dukungan video belum terbukti"
+      },
+      {
+        "provider": "Groq (BUKAN Grok)",
+        "priority": 5,
+        "capability": "script_dialogue_prompt_only",
+        "capability_proven": true,
+        "status": "Connected",
+        "quota": null,
+        "estimated_cost": "free tier teks (usage token tercatat per panggilan)",
+        "blocker": "bukan video generator — hanya membantu script/dialog/prompt"
+      }
+    ],
+    "primary_provider": "Google Flow/Veo",
+    "active_provider": null,
+    "fallback_order": [
+      "Google Flow/Veo",
+      "Grok xAI",
+      "Gemini/Veo",
+      "Leonardo AI",
+      "Groq (BUKAN Grok)"
+    ],
+    "queued_jobs": [
+      {
+        "job_id": "video-0001",
+        "status": "QUEUED",
+        "task": {
+          "project": "CEO Dingin Jatuh Cinta kepada Gadis Miskin",
+          "shot": "shot-01",
+          "prompt": "CEO menangkap tangan antagonis yang hendak menampar pelayan di gala",
+          "character_identity": "Lu Beichen + Lin Xiaoyu (anchor konsistensi paket produksi)",
+          "scene_continuity": "gala keluarga Lu, hook 5 detik pertama",
+          "duration_s": 8,
+          "aspect_ratio": "9:16",
+          "quality": "720x1280"
+        },
+        "switching_reasons": [
+          {
+            "provider": "Google Flow/Veo",
+            "keputusan": "dilewati",
+            "alasan": "kredit habis (saldo terakhir 0); saldo kredit habis (0), menunggu refresh harian terbukti terisi"
+          },
+          {
+            "provider": "Grok xAI",
+            "keputusan": "dilewati",
+            "alasan": "key ditolak 'Incorrect API key'; kemampuan video API resmi belum terbukti"
+          },
+          {
+            "provider": "Gemini/Veo",
+            "keputusan": "dilewati",
+            "alasan": "Gemini teks + analisis gambar terbukti; generasi video via API BELUM terbukti capability/quota-nya"
+          },
+          {
+            "provider": "Leonardo AI",
+            "keputusan": "dilewati",
+            "alasan": "belum ada Production API Key; dukungan video belum terbukti"
+          },
+          {
+            "provider": "Groq (BUKAN Grok)",
+            "keputusan": "bukan video generator",
+            "alasan": "Groq hanya script/dialog/prompt, tidak pernah ditandai video generator"
+          }
+        ],
+        "prompt_assist": "Groq/Gemini dapat menyiapkan prompt sambil menunggu provider video"
+      }
+    ],
+    "failed_jobs": []
+  },
+  "routing": {
+    "ide_konflik_dialog_tren": {
+      "utama": "Grok xAI",
+      "fallback": "Groq (fallback berlabel, bukan Grok)"
+    },
+    "naskah_storyboard_analisis_konsistensi": {
+      "utama": "Google Gemini",
+      "fallback": null
+    },
+    "karakter_lokasi_adegan": {
+      "utama": "Leonardo AI",
+      "fallback": "Generator gambar Muse (fallback berlabel)"
+    },
+    "video": {
+      "utama": "Google Flow/Veo",
+      "fallback": null
+    },
+    "voice_subtitle_editor_qc": {
+      "utama": "Backend lokal studio (TTS/FFmpeg/validator)",
+      "fallback": null
+    }
+  }
+}

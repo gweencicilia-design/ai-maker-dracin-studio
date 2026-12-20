@@ -37,6 +37,7 @@ Skill ini bekerja pada tahapnya sendiri dan tidak melompati dependensi tahap seb
 - `dracin-scene-image-maker`
 - `dracin-video-generator`
 
+- `leonardo-ai-connector` — memakai anchor konsistensi skill ini dan Character Reference (preprocessorId 397 Phoenix/133 SDXL) untuk menjaga wajah/rambut/kostum; kemiripan tidak dijamin, QC tetap di skill ini.
 ## Error Handling
 - Bila backend/layanan belum terhubung: biarkan status pekerjaan Waiting, catat blocker dan kebutuhan persisnya (akses/API resmi/izin pemilik), jangan membuat koneksi palsu.
 - Bila hasil gagal QC: kembalikan ke Revision dengan alasan spesifik, jangan menandai Completed.

@@ -35,6 +35,8 @@ Skill ini bekerja pada tahapnya sendiri dan tidak melompati dependensi tahap seb
 - `dracin-character-consistency`
 - `dracin-video-generator`
 
+- `gemini-ai-connector` — prompt adegan (`generate-scene-prompts`) dan analisis gambar referensi (`analyze-reference-image`) teruji nyata.
+- `leonardo-ai-connector` — backend gambar opsional (prepared_not_tested) untuk karakter/adegan dari prompt skill ini; hasil disimpan per episode/adegan.
 ## Error Handling
 - Bila backend/layanan belum terhubung: biarkan status pekerjaan Waiting, catat blocker dan kebutuhan persisnya (akses/API resmi/izin pemilik), jangan membuat koneksi palsu.
 - Bila hasil gagal QC: kembalikan ke Revision dengan alasan spesifik, jangan menandai Completed.

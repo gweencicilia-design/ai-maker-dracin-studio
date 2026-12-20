@@ -6,7 +6,7 @@ from integrations.google_flow_veo import FlowRenderPlan, FlowShotPackage
 
 class TestStubsHonest(unittest.TestCase):
     def test_leonardo_not_connected(self):
-        self.assertEqual(leonardo_ai.STATUS, "manual_workflow_only")
+        self.assertEqual(leonardo_ai.STATUS, "prepared_not_tested")
         with self.assertRaises(leonardo_ai.NotConnectedError):
             leonardo_ai.generate("prompt")
     def test_grok_not_connected(self):

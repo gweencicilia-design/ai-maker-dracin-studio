@@ -40,6 +40,8 @@ Skill ini bekerja pada tahapnya sendiri dan tidak melompati dependensi tahap seb
 - `dracin-quality-control`
 - `dracin-publishing-manager`
 
+- `dracin-multi-ai-orchestrator` — Boss mengorkestrasi Grok/Gemini/Leonardo + fallback berlabel; status provider di docs/provider-status.json
+- `leonardo-ai-connector` — backend gambar opsional (prepared_not_tested); Boss memberi gerbang persetujuan kredit sebelum generation dan menerima laporan generation ID/biaya/status.
 ## Error Handling
 - Bila backend/layanan belum terhubung: biarkan status pekerjaan Waiting, catat blocker dan kebutuhan persisnya (akses/API resmi/izin pemilik), jangan membuat koneksi palsu.
 - Bila hasil gagal QC: kembalikan ke Revision dengan alasan spesifik, jangan menandai Completed.
