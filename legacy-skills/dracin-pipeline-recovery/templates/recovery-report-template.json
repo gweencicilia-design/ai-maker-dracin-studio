@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "project": "MUSE DRACIN STUDIO",
+  "run_id": "",
+  "checked_at": "",
+  "mode": "read_only",
+  "system_changes_made": false,
+  "skills": {
+    "dracin_image_generation": {
+      "owner": "Hua Mei 华美",
+      "initial_status": "Pending-test",
+      "result": "PENDING_TEST",
+      "tests": [],
+      "evidence": [],
+      "blockers": [],
+      "approval_required": []
+    },
+    "comfyui-connect-preflight": {
+      "owner": "Long Fei 龙飞",
+      "initial_status": "Pending-test",
+      "result": "PENDING_TEST",
+      "tests": [],
+      "evidence": [],
+      "blockers": [],
+      "approval_required": []
+    },
+    "wan22-video": {
+      "owner": "Long Fei 龙飞",
+      "initial_status": "Pending-test",
+      "result": "PENDING_TEST",
+      "tests": [],
+      "evidence": [],
+      "blockers": [],
+      "approval_required": []
+    },
+    "dracin-lip-sync": {
+      "owner": "Bai Ling 白灵",
+      "initial_status": "Pending-test",
+      "result": "PENDING_TEST",
+      "tests": [],
+      "evidence": [],
+      "blockers": [],
+      "approval_required": []
+    },
+    "whisperx-subtitles": {
+      "owner": "Jian Feng 剪风",
+      "initial_status": "Pending-test",
+      "result": "PENDING_TEST",
+      "tests": [],
+      "evidence": [],
+      "blockers": [],
+      "approval_required": []
+    }
+  },
+  "dashboard_status_updated": false,
+  "notes": []
+}

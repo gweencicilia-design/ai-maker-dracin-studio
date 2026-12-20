@@ -1,0 +1,35 @@
+{
+  "project_id": "VERTICAL_PROJECT_001",
+  "skill": "ffmpeg-vertical-assembly",
+  "skill_version": "1.0.0",
+  "status": "draft",
+  "output": {
+    "path": null,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pixel_format": "yuv420p",
+    "duration_seconds": null,
+    "file_size_bytes": null
+  },
+  "tools": {
+    "ffmpeg_version": null,
+    "ffprobe_version": null
+  },
+  "inputs": [],
+  "audio_tracks": [],
+  "subtitles": [],
+  "render": {
+    "command_reference": null,
+    "exit_code": null,
+    "warnings": []
+  },
+  "qc": {
+    "status": "PENDING",
+    "checks": [],
+    "evidence": []
+  },
+  "errors": []
+}

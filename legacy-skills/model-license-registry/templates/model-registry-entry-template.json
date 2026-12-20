@@ -1,0 +1,44 @@
+{
+  "asset_id": "MODEL_0001",
+  "name": "",
+  "asset_type": "other",
+  "publisher": "",
+  "source_url": "",
+  "version_or_revision": "",
+  "file_variant": "",
+  "license_name": "",
+  "license_url": "",
+  "license_scope": {
+    "weights": "unknown",
+    "code": "unknown",
+    "configuration": "unknown",
+    "dependencies": "unknown",
+    "dataset": "unknown",
+    "outputs": "unknown"
+  },
+  "permissions": {
+    "private_use": null,
+    "public_posting": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null
+  },
+  "attribution_required": null,
+  "attribution_text": "",
+  "acceptable_use_or_restrictions": [],
+  "gated_or_access_terms": [],
+  "intended_use": "",
+  "evidence_checked_at": "",
+  "evidence": [
+    {
+      "url": "",
+      "description": "",
+      "accessed_at": ""
+    }
+  ],
+  "evidence_notes": "",
+  "status": "UNKNOWN",
+  "reviewer": "",
+  "project_usage": [],
+  "change_log": []
+}

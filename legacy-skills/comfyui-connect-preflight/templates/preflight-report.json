@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "status": "UNKNOWN",
+  "checked_at": "",
+  "muse_runtime": {
+    "location": "UNKNOWN",
+    "host_label": "",
+    "notes": ""
+  },
+  "comfyui": {
+    "endpoint_redacted": "",
+    "host_type": "UNKNOWN",
+    "dns": "NOT_CHECKED",
+    "tcp": "NOT_CHECKED",
+    "http_api": "NOT_CHECKED",
+    "websocket": "NOT_CHECKED",
+    "tls": "NOT_CHECKED",
+    "version": null
+  },
+  "workflow": {
+    "workflow_file": null,
+    "format": "UNKNOWN",
+    "required_nodes": [],
+    "missing_nodes": [],
+    "required_models": [],
+    "missing_models": [],
+    "queue_submitted": false
+  },
+  "security": {
+    "credentials_redacted": true,
+    "public_exposure_changed": false,
+    "configuration_changed": false
+  },
+  "blockers": [],
+  "evidence": [],
+  "recommended_next_steps": [],
+  "user_approval_required_for_changes": true
+}

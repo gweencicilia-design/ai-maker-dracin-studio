@@ -86,6 +86,13 @@ python3 tests/run_tests.py
 python3 -m unittest discover -s tests -v
 ```
 
+## Legacy Skills
+
+Skill Muse generasi pertama studio (Hua Mei, lip-sync, FFmpeg assembly,
+pipeline recovery, dan lainnya) tersimpan di `legacy-skills/` beserta status
+bukti jujurnya (TESTED-PASS/PARTIAL) dan pemetaan ke karyawan AI Maker.
+Lihat `legacy-skills/README.md`.
+
 ## Lisensi
 
 MIT — lihat `LICENSE`.

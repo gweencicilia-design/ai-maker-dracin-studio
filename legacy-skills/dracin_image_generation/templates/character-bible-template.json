@@ -1,0 +1,25 @@
+{
+  "character_id": "CHAR_001",
+  "name": "",
+  "role": "",
+  "identity_lock_status": "draft",
+  "stable_identity": {
+    "face_shape": "",
+    "eyes": "",
+    "nose": "",
+    "lips": "",
+    "skin_tone": "",
+    "apparent_age_range": "",
+    "hair_identity": "",
+    "body_proportions": "",
+    "distinguishing_features": []
+  },
+  "reference_images": {
+    "front": null,
+    "side": null,
+    "three_quarter": null
+  },
+  "default_costume": "",
+  "continuity_notes": [],
+  "approved_variations": []
+}

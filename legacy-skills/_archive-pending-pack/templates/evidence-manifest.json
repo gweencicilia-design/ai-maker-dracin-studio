@@ -1,0 +1,17 @@
+{
+  "project": "DRACIN STUDIO",
+  "episode": "",
+  "skill": "",
+  "status": "BLOCKED",
+  "test_timestamp": "",
+  "job_id": "",
+  "runtime": "",
+  "artifacts": [],
+  "qc": {
+    "reviewer": "",
+    "decision": "NOT_REVIEWED",
+    "notes": []
+  },
+  "system_changes_made": false,
+  "paid_operation_performed": false
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "project": "",
+  "scene_id": "",
+  "character_bible_id": "",
+  "status": "BLOCKED",
+  "backend": {
+    "provider": null,
+    "adapter_version": null,
+    "model": null,
+    "model_revision": null,
+    "health_check": "UNKNOWN",
+    "job_id": null,
+    "license_registry_ref": null
+  },
+  "inputs": {
+    "source_visual": null,
+    "audio_file": null,
+    "transcript_language": null,
+    "duration_seconds": null,
+    "fps": null,
+    "resolution": null,
+    "aspect_ratio": "9:16"
+  },
+  "render": {
+    "submitted": false,
+    "completed": false,
+    "output_file": null,
+    "settings": {},
+    "cost_approved": false
+  },
+  "qc": {
+    "critical_checks_passed": false,
+    "failed_checks": [],
+    "start_frame_notes": "",
+    "middle_frame_notes": "",
+    "end_frame_notes": "",
+    "reviewer": null
+  },
+  "evidence": [],
+  "blockers": [],
+  "user_approval": {
+    "required": true,
+    "approved": false,
+    "approved_by": null,
+    "approved_at": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "project_id": "DRACIN_PROJECT_001",
+  "skill_version": "1.0.1",
+  "status": "draft",
+  "backend": null,
+  "model": null,
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": "SCENE_001",
+      "description": "",
+      "keyframes": [
+        {
+          "keyframe_id": "SCENE_001_KF_01",
+          "prompt": "",
+          "negative_prompt": "",
+          "output_path": null,
+          "render_status": "not_executed",
+          "qc_status": "PENDING"
+        },
+        {
+          "keyframe_id": "SCENE_001_KF_02",
+          "prompt": "",
+          "negative_prompt": "",
+          "output_path": null,
+          "render_status": "not_executed",
+          "qc_status": "PENDING"
+        },
+        {
+          "keyframe_id": "SCENE_001_KF_03",
+          "prompt": "",
+          "negative_prompt": "",
+          "output_path": null,
+          "render_status": "not_executed",
+          "qc_status": "PENDING"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

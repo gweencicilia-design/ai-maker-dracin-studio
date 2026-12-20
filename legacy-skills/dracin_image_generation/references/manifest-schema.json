@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dracin Image Production Manifest",
+  "type": "object",
+  "required": [
+    "project_id",
+    "skill_version",
+    "status",
+    "scenes"
+  ],
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "skill_version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "preflight",
+        "rendering",
+        "qc_pending",
+        "approved",
+        "blocked"
+      ]
+    },
+    "backend": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_id",
+          "keyframes"
+        ],
+        "properties": {
+          "scene_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "keyframes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "keyframe_id": {
+                  "type": "string"
+                },
+                "prompt": {
+                  "type": "string"
+                },
+                "negative_prompt": {
+                  "type": "string"
+                },
+                "output_path": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "render_status": {
+                  "enum": [
+                    "not_executed",
+                    "queued",
+                    "completed",
+                    "failed"
+                  ]
+                },
+                "qc_status": {
+                  "enum": [
+                    "PENDING",
+                    "PASS",
+                    "REVISION",
+                    "FAIL"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

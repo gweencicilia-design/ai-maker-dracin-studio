@@ -1,0 +1,29 @@
+{
+  "scene_id": "SCENE_001",
+  "character_bible_id": "",
+  "shot_id": "SHOT_001",
+  "dialogue": {
+    "language": "zh-CN",
+    "transcript": "",
+    "audio_file": "",
+    "speaker": ""
+  },
+  "visual": {
+    "source_image_or_video": "",
+    "reference_images": [],
+    "duration_seconds": 5,
+    "fps": 24,
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16"
+  },
+  "backend": {
+    "provider": "",
+    "model": "",
+    "revision": "",
+    "license_registry_ref": ""
+  },
+  "approval": {
+    "render_authorized": false,
+    "paid_compute_authorized": false
+  }
+}

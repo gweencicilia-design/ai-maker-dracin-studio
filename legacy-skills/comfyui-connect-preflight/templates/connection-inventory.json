@@ -1,0 +1,13 @@
+{
+  "muse_runtime_location": "UNKNOWN",
+  "comfyui_location": "UNKNOWN",
+  "endpoint": "",
+  "scheme": "http",
+  "port": null,
+  "auth_required": "UNKNOWN",
+  "reverse_proxy_or_tunnel": "UNKNOWN",
+  "comfyui_version_expected": "",
+  "workflow_name": "",
+  "required_custom_nodes": [],
+  "required_models": []
+}
